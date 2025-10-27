@@ -116,7 +116,7 @@ function createDefaultGrid() {
     { id: 42, name: "Obtain a rare unique from Tombs of Amascut", points: 1000, icon: "/icons/toa.png" },
     { id: 43, name: "Build a demonic throne in your player-owned house", points: 1000, icon: "/icons/throne.png" },
     { id: 44, name: "Deposit a skillcape into your player-owned house", points: 350, icon: "/icons/max.png" },
-    { id: 45, name: "Defeat the lesser demon in the Wizards' Tower", points: 1000, icon: "/icons/demon.png" },
+    { id: 45, name: "Defeat the lesser demon in the Wizards' Tower", points: 100, icon: "/icons/demon.png" },
     { id: 46, name: "Reach 1,500 total level", points: 350, icon: "/icons/skill.png" },
     { id: 47, name: "Obtain a rare drop from Araxxor", points: 1000, icon: "/icons/araxxor.png" },
     { id: 48, name: "Obtain a rare drop from Theatre of Blood", points: 1000, icon: "/icons/tob.png" }
